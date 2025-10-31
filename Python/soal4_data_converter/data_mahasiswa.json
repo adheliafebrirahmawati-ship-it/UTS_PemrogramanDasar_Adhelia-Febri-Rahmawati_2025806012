@@ -1,0 +1,32 @@
+[
+    {
+        "nama": "Sinta",
+        "nim": "2310003",
+        "nilai_akhir": 90.0,
+        "mutu": "A"
+    },
+    {
+        "nama": "Rina",
+        "nim": "2310001",
+        "nilai_akhir": 85.5,
+        "mutu": "A"
+    },
+    {
+        "nama": "Adi",
+        "nim": "2310004",
+        "nilai_akhir": 72.3,
+        "mutu": "B"
+    },
+    {
+        "nama": "Doni",
+        "nim": "2310002",
+        "nilai_akhir": 61.5,
+        "mutu": "C"
+    },
+    {
+        "nama": "Budi",
+        "nim": "2310005",
+        "nilai_akhir": 50.0,
+        "mutu": "D"
+    }
+]

@@ -1,0 +1,20 @@
+=== HASIL ANALISIS TEKS ===
+
+Jumlah baris     : 11
+Jumlah kata      : 237
+Jumlah huruf vokal     : 646
+Jumlah huruf konsonan  : 843
+
+5 Kata yang paling sering muncul:
+- dan        (8x)
+- di         (8x)
+- cuaca      (7x)
+- hujan      (6x)
+- yang       (6x)
+
+Grafik Frekuensi Kata:
+dan        ########
+di         ########
+cuaca      #######
+hujan      ######
+yang       ######

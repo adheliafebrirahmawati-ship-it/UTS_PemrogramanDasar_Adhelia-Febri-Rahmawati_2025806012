@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Data Mahasiswa via Web</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>📚 Sistem Data Mahasiswa (Versi Web)</h1>
+    <form id="formMahasiswa">
+      <input type="text" id="nama" placeholder="Nama" required />
+      <input type="text" id="nim" placeholder="NIM" required />
+      <input type="number" id="tugas" placeholder="Nilai Tugas" required />
+      <input type="number" id="uts" placeholder="Nilai UTS" required />
+      <input type="number" id="uas" placeholder="Nilai UAS" required />
+      <button type="submit">Tambah Data</button>
+    </form>
+
+    <table id="tabelMahasiswa">
+      <thead>
+        <tr>
+          <th>Nama</th>
+          <th>NIM</th>
+          <th>Tugas</th>
+          <th>UTS</th>
+          <th>UAS</th>
+          <th>Nilai Akhir</th>
+          <th>Mutu</th>
+          <th>Aksi</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+
+    <div class="actions">
+      <button id="btnClear">🧹 Hapus Semua</button>
+      <button id="btnExport">💾 Simpan ke CSV</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
